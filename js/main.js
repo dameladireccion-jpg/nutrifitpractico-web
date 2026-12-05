@@ -69,7 +69,7 @@ const REVIEWS=[
   {name:"Alejandra E.",stars:5,text:"Estaba totalmente estancada con el gimnasio y las comidas. Hacer el test gratuito fue revelador y el plan nutricional y de entrenamiento me devolvió el norte. Un 10 en profesionalidad."},
   {name:"Judith P.",stars:5,text:"Hartísima de probar dietas milagro que me dejaban sin energía el jueves. Este método con comida real es el único que me ha funcionado de verdad. Gracias por todo."},
   {name:"Osiris P.",stars:5,text:"Excelente plan de nutrición para personas ocupadas. Cero recetas de 3 horas. Comida rápida, barata y efectiva. Recomiendo el servicio a 100%."},
-  {name:"Ana María R.",stars:5,text:"El test de diagnóstico gratuito ya te abre los ojos de por qué estabas fallando. El plan de 28 días es directo, económico y muy fácil de seguir trabajando de cara al público."}
+  {name:"Ana María R.",stars:5,text:"El test gratuito ya te abre los ojos de por qué estabas fallando. El plan de 28 días es directo, económico y muy fácil de seguir trabajando de cara al público."}
 ];
 (function(){
   const track=document.getElementById("reviews");

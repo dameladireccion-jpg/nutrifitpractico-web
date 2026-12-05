@@ -156,7 +156,7 @@ body{padding-bottom:24px}
   <div id="aviso" class="aviso hide">
     <h3>Revisión de progreso · ¡Has completado tus sesiones, <span class="cn1"></span>! 🎉</h3>
     <p id="avisoTxt">Tras unas semanas de constancia, el cuerpo se adapta al esfuerzo y a la ingesta. Es buena señal, y también el momento de revisar cargas y calorías si quieres seguir avanzando.</p>
-    <p>Rellena el check-in (2 min) y recibirás tu plan actualizado. Es voluntario: <b>28 €, pago único</b>, sin renovaciones automáticas.</p>
+    <p>Rellena el check-in (2 min) y recibirás tu plan actualizado. Es voluntario: <b>29 €, pago único</b>, sin renovaciones automáticas.</p>
     <a class="btn" id="lnkCheck" target="_blank" rel="noopener">Hacer el check-in</a>
   </div>
 
@@ -535,7 +535,7 @@ function videoBlock(e){
   let body=e.anim?`<div data-anim="${e.anim}"></div>`:"";
   if(id)body+=`<div data-yt="${id}"></div>`;
   else if(e.video)body+=`<a class="btn sm" href="${esc(e.video)}" target="_blank" rel="noopener">▶ Abrir vídeo</a>`;
-  else if(!e.anim)body+=`<p class="note">Vídeo en preparación. Mientras tanto: <a style="color:var(--lime)" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(e.n+" técnica correcta")}">buscar la técnica</a>.</p>`;
+  else if(!e.anim)body+=`<p class="note">Mira cómo se hace: <a style="color:var(--lime)" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(e.n+" técnica correcta")}">ver la técnica</a>.</p>`;
   return `<details class="vid" data-vid><summary>▶ Ver cómo se hace</summary><div class="body">${body}${e.tip&&!e.anim?`<p class="tip">💡 ${esc(e.tip)}</p>`:""}</div></details>`;
 }
 document.addEventListener("toggle",ev=>{const d=ev.target;if(d.dataset&&d.dataset.vid!==undefined&&d.open){const an=d.querySelector("[data-anim]");if(an)NFA.mount(an);const h=d.querySelector("[data-yt]");
@@ -668,7 +668,7 @@ function comprobarBloqueo(){
     const n=S.hist.length;
     $(".wrap").innerHTML=`<div class="aviso" style="margin-top:24px"><h3>${HAS_TRAIN?"Has completado tu plan de entrenamiento":"Tu plan de 28 días ha terminado"}</h3>
       <p>Has completado <b>${n}</b> ${n===1?"sesión":"sesiones"}${S.prog.length?` y registrado <b>${S.prog.length}</b> medidas`:""}. ¡Buen trabajo, ${esc(CLIENT.nombre.split(" ")[0])}!</p>
-      <p>${HAS_AJUSTE?"Tu ajuste está incluido: cuéntanos cómo te ha ido y recibirás tu plan actualizado.":"Para seguir, cuéntanos cómo te ha ido y recibirás un plan nuevo. Es voluntario: 28 €, pago único, sin renovaciones automáticas."}</p>
+      <p>${HAS_AJUSTE?"Tu ajuste está incluido: cuéntanos cómo te ha ido y recibirás tu plan actualizado.":"Para seguir, cuéntanos cómo te ha ido y recibirás un plan nuevo. Es voluntario: 29 €, pago único, sin renovaciones automáticas."}</p>
       <p><a class="btn" target="_blank" rel="noopener" href="${esc(HAS_AJUSTE?CLIENT.ajusteUrl:CLIENT.renovarUrl)}">${HAS_AJUSTE?"Pedir mi ajuste":"Renovar mi plan"}</a></p></div>`;
   }
 }
