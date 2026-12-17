@@ -452,3 +452,16 @@ html{scroll-padding-top:72px}
 @media (min-width:860px){.t-m{display:none}.t-d{display:inline}}
 @media (max-width:420px){.nav{gap:11px}.brand img{height:42px;width:auto}}
 @media (max-width:359px){.nav{gap:8px}}
+
+/* ---- Guías SEO ---- */
+.art{max-width:780px;margin:0 auto;padding:8px 20px 8px}
+.art h2{font-size:clamp(24px,3.6vw,32px);margin:38px 0 12px}
+.art p,.art li{color:var(--tx)}
+.art ul,.art ol{padding-left:22px;margin:10px 0}
+.art li{margin:7px 0}
+.art-hero .lead{max-width:720px}
+.rel{display:grid;gap:12px;margin:14px 0}
+.rel a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;font-weight:700}
+.rel a span{display:block;color:var(--mut);font-weight:400;font-size:15px;margin-top:2px}
+.crumbs{font-size:14px;color:var(--mut);margin:0 0 10px}.crumbs a{color:var(--mut)}
+.art-cta{text-align:center;margin:36px 0 10px}
