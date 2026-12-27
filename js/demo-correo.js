@@ -54,7 +54,7 @@
   function cerrar() {
     caja.textContent = '';
     caja.style.cssText = 'position:fixed;inset:0;z-index:100000;background:rgba(20,20,20,.97);display:flex;flex-direction:column;justify-content:center;padding:24px;overflow:auto';
-    caja.appendChild(texto('Tu día de prueba ha terminado', 'font-size:22px;font-weight:800'));
+    caja.appendChild(texto('Se acabó tu día de prueba. ¡Gracias por curiosear!', 'font-size:22px;font-weight:800'));
     opciones();
     document.body.appendChild(caja);
     document.body.style.overflow = 'hidden';

@@ -49,6 +49,7 @@
     a.textContent = "Pruébalo gratis un día →";
     s.appendChild(a);
     s.appendChild(ya);
+    s.appendChild(el("p", "rs", "En un rato te llega al correo lo que te recomienda el equipo de NutriFit."));
     s.appendChild(el("p", "rs", "App de ejemplo · 24 horas · sin tarjeta"));
     box.appendChild(s);
     window.scrollTo(0, 0);
