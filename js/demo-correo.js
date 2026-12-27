@@ -13,7 +13,7 @@
   if (ver !== 'hoy' && location.pathname.indexOf('/muestra/') !== 0) history.replaceState(null, '', '/muestra/' + ver + location.search);
 
   var fin = 0;
-  if (ver !== 'hoy') {
+  if (ver !== 'hoy' || window.nfV5) {
     try {
       var ini = +localStorage.getItem('nf_muestra_t');
       if (!ini || ini > Date.now()) { ini = Date.now(); localStorage.setItem('nf_muestra_t', ini); }
