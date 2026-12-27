@@ -43,11 +43,13 @@
     var a = el("a", "rb", "Abrir mi app gratis →");
     a.href = "/demo-app.html?plan=completo&tab=" + tab + "&ver=test&src=" + encodeURIComponent(src);
     var ya = el("a", "ry", "La quiero ya · desde 39 €"); ya.href = a.href + "&pago=1";
-    s.appendChild(el("p", "rm", (r.nombre ? r.nombre + ": " : "") + r.emp));
-    s.appendChild(el("h1", "", "Prueba la app gratis"));
-    s.appendChild(el("p", "rs", "24 horas · sin tarjeta · app de ejemplo"));
+    s.appendChild(el("h1", "", (r.nombre ? r.nombre + ", ¿te" : "¿Te") + " imaginas…"));
+    ["cargar la maleta para irte de viaje sin acabar reventado?", "subir las bolsas de Mercadona sin quedarte sin aire?", "limpiar la casa sin tener que sentarte a la mitad?"].forEach(function (t) { s.appendChild(el("p", "rm", t)); });
+    s.appendChild(el("p", "rc", "Cuidarte es eso: hacer tus cosas sin cansarte tanto."));
+    a.textContent = "Pruébalo gratis un día →";
     s.appendChild(a);
     s.appendChild(ya);
+    s.appendChild(el("p", "rs", "App de ejemplo · 24 horas · sin tarjeta"));
     box.appendChild(s);
     window.scrollTo(0, 0);
   }

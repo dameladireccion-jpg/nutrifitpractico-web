@@ -31,8 +31,8 @@
   function texto(t, css) { var p = document.createElement('p'); p.textContent = t; p.style.cssText = 'margin:6px 0;text-align:center;color:#fff;' + (css || ''); return p; }
   var caja = document.createElement('div');
   function opciones() {
-    caja.appendChild(texto('¿Cuántas cosas has dejado de hacer sin darte cuenta?', 'font-weight:800;font-size:17px'));
-    caja.appendChild(texto('Cuidarte es salud. La tuya va con tus gustos.', 'font-size:14px'));
+    caja.appendChild(texto('¿Te imaginas cargar la maleta sin acabar reventado, o subir las bolsas de Mercadona sin quedarte sin aire?', 'font-weight:800;font-size:16px'));
+    caja.appendChild(texto('Cuidarte es eso: hacer tus cosas sin cansarte tanto.', 'font-size:14px;color:#BCFC14'));
     caja.appendChild(pago('Comida y entreno · 59 €', 'https://buy.stripe.com/3cIdRaa4pgcB4refezdAk0O', true));
     caja.appendChild(pago('Solo comida · 39 €', 'https://buy.stripe.com/28E28sccx0dDe1O6I3dAk0N'));
     caja.appendChild(pago('Solo entreno · 39 €', 'https://buy.stripe.com/00w14oekFd0p6zm8QbdAk0R'));
