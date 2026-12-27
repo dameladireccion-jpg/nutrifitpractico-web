@@ -32,5 +32,5 @@
       b.click(); return true;
     });
   });
-  f.src = '/v5-k7q2m9.html';
+  f.src = '/v5-k7q2m9';
 })();

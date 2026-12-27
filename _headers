@@ -16,3 +16,5 @@
   Cache-Control: public, max-age=0, must-revalidate
 /vendor/*
   Cache-Control: public, max-age=2592000
+/v5-k7q2m9
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
