@@ -45,7 +45,7 @@
     var ya = el("a", "ry", "La quiero ya · desde 39 €"); ya.href = a.href + "&pago=1";
     if (r.nombre) { var n = "#n=" + encodeURIComponent(r.nombre); a.href += n; ya.href += n; }
     s.appendChild(el("h1", "", (r.nombre ? r.nombre + ", ¿te" : "¿Te") + " imaginas…"));
-    ["cargar la maleta para irte de viaje sin acabar reventado?", "subir las bolsas de Mercadona sin quedarte sin aire?", "limpiar la casa sin tener que sentarte a la mitad?"].forEach(function (t) { s.appendChild(el("p", "rm", t)); });
+    ["subir las bolsas de Mercadona sin quedarte sin aire?", "limpiar la casa sin tener que sentarte a la mitad?"].forEach(function (t) { s.appendChild(el("p", "rm", t)); });
     s.appendChild(el("p", "rc", "Cuidarte es eso: hacer tus cosas sin cansarte tanto."));
     a.textContent = "Pruébalo gratis un día →";
     s.appendChild(a);
