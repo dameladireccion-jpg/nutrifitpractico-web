@@ -31,6 +31,8 @@
   function texto(t, css) { var p = document.createElement('p'); p.textContent = t; p.style.cssText = 'margin:6px 0;text-align:center;color:#fff;' + (css || ''); return p; }
   var caja = document.createElement('div');
   function opciones() {
+    caja.appendChild(texto('¿Cuántas cosas has dejado de hacer sin darte cuenta?', 'font-weight:800;font-size:17px'));
+    caja.appendChild(texto('Cuidarte es salud. La tuya va con tus gustos.', 'font-size:14px'));
     caja.appendChild(pago('Comida y entreno · 59 €', 'https://buy.stripe.com/3cIdRaa4pgcB4refezdAk0O', true));
     caja.appendChild(pago('Solo comida · 39 €', 'https://buy.stripe.com/28E28sccx0dDe1O6I3dAk0N'));
     caja.appendChild(pago('Solo entreno · 39 €', 'https://buy.stripe.com/00w14oekFd0p6zm8QbdAk0R'));
@@ -53,7 +55,6 @@
     caja.textContent = '';
     caja.style.cssText = 'position:fixed;inset:0;z-index:100000;background:rgba(20,20,20,.97);display:flex;flex-direction:column;justify-content:center;padding:24px;overflow:auto';
     caja.appendChild(texto('Tu día de prueba ha terminado', 'font-size:22px;font-weight:800'));
-    caja.appendChild(texto('La tuya va con tus gustos.'));
     opciones();
     document.body.appendChild(caja);
     document.body.style.overflow = 'hidden';
