@@ -33,10 +33,10 @@
   function opciones() {
     caja.appendChild(texto('¿Te imaginas cargar la maleta sin acabar reventado, o subir las bolsas de Mercadona sin quedarte sin aire?', 'font-weight:800;font-size:16px'));
     caja.appendChild(texto('Cuidarte es eso: hacer tus cosas sin cansarte tanto.', 'font-size:14px;color:#BCFC14'));
-    caja.appendChild(pago('Comida y entreno · 59 €', 'https://buy.stripe.com/3cIdRaa4pgcB4refezdAk0O', true));
-    caja.appendChild(pago('Solo comida · 39 €', 'https://buy.stripe.com/28E28sccx0dDe1O6I3dAk0N'));
-    caja.appendChild(pago('Solo entreno · 39 €', 'https://buy.stripe.com/00w14oekFd0p6zm8QbdAk0R'));
-    caja.appendChild(texto('Pago único · 28 días · no se renueva solo', 'font-size:12px;opacity:.75'));
+    caja.appendChild(pago('Reservar comida y entreno · 59 €', 'https://buy.stripe.com/3cIdRaa4pgcB4refezdAk0O', true));
+    caja.appendChild(pago('Reservar solo comida · 39 €', 'https://buy.stripe.com/28E28sccx0dDe1O6I3dAk0N'));
+    caja.appendChild(pago('Reservar solo entreno · 39 €', 'https://buy.stripe.com/00w14oekFd0p6zm8QbdAk0R'));
+    caja.appendChild(texto('Una sola vez · 28 días · no se renueva solo', 'font-size:12px;opacity:.75'));
   }
   function barra() {
     caja.style.cssText = 'position:fixed;left:12px;right:12px;bottom:58px;z-index:99999;box-shadow:0 4px 18px rgba(0,0,0,.5);border-radius:30px';
