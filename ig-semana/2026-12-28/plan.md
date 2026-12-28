@@ -8,15 +8,14 @@ Si la hora ya pasó al programar: la del 28 se sube en el momento. Si IG no admi
 ## Publicar (Windsor IG + Facebook como página)
 - Lun 28 19:00 post_2026-12-28_1900_lista.jpg
   Caption:
-  Fuiste a por pan y volviste sin cena 🛒
-  La compra de 7 días ya pensada: comenta LISTA y te la enviamos.
-  Sin pesar nada. Guárdalo para el próximo súper.
+  Descanse en paz, lechuga del lunes 🥬
+  Comenta LISTA y te mando la compra de 7 días ya decidida. Mándaselo a quien compra ensalada por fe.
   #listadelacompra #menusemanal #cenasfaciles #valencia #nutrifitpractico
   Ganchos alternativos: «La lista va antes que el carro» / «¿Qué cenas el jueves? Exacto» / «7 cenas, una sola compra»
 - Mié 30 19:00 carrusel_2026-12-30_1900_1..7.jpg
   Caption:
-  Nochevieja, Año Nuevo y Reyes: tres mesas y tú en medio 🦐
-  Cinco trucos para disfrutar sin acabar rodando hasta el sofá.
+  Tres comilonas y un solo pantalón 🦐
+  Cinco trucos para salir vivo de Nochevieja, Año Nuevo y Reyes.
   Guárdalo y mándaselo a quien repite turrón. ¿Planes para enero? Escríbenos TEST por mensaje (28 días, pago único desde 39 €).
   #nochevieja #comidasnavideñas #habitossaludables #nutricionpractica #nutrifitpractico
   Ganchos alternativos: «El turrón no muerde. Llegar con hambre, sí» / «Guía para no discutir con el pantalón» / «5 trucos que no estropean la cena»
@@ -50,3 +49,6 @@ Si escriben LISTA por mensaje: enviar lista_compra_7_dias.jpg + «Aquí la tiene
 1. Funcionó: el vídeo (reels 112-167 vistas; fotos y carruseles 7-63) y preguntar algo (sorteo: 18 comentarios).
 2. Falló: demasiadas piezas de feed planas casi sin alcance, 0 pagos; 2 tests reales (ig_dm, ig_auto).
 3. Se prueba: palabra LISTA con entregable concreto (copiado de gonzalodiazfit: «comenta CARNE», 1,28 M vistas, 6.038 comentarios) y solo 2 piezas de feed.
+
+## Comentarios PRUEBO (reels)
+Responder «¡Te lo mando!» y por DM: «Aquí va: https://nutrifitpractico.es/test?src=ig_dm — 1 minuto y tienes la app de ejemplo un día. ¿Te cuesta más la comida o el entreno?»
