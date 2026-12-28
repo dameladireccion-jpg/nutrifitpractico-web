@@ -71,13 +71,21 @@ def build(name,clip,segs,hook,hcols,subsA,mp3,subsB,shots,ctaT,track):
         k=(tuple(ws),i)
         if k not in cache: cache[k]=sub_layer(ws,i)
         return cache[k]
-    cuts=[0,1.9,4.2,6.4,99]
+    cuts=[0]
+    while cuts[-1]+1.45<dA-0.9: cuts.append(round(cuts[-1]+(1.9 if len(cuts)==1 else 1.45),2))
+    cuts.append(99)
+    SC=[1.07,1.22,1.05,1.18,1.10,1.26];PX=[0,-34,30,-22,36,0]
     for n in range(nA):
-        t=n/FPS;k=next(j for j in range(4) if cuts[j]<=t<cuts[j+1])
-        s=[1.06,1.18,1.02,1.14][k]+0.012*(t-cuts[k])
-        if t<0.35: s+=0.28*(1-t/0.35)**2
-        dx=26*np.sin(60*t)*max(0,1-t/0.4)
-        f=zoom(A[n],s,dx)
+        t=n/FPS;k=next(j for j in range(len(cuts)-1) if cuts[j]<=t<cuts[j+1])
+        u=t-cuts[k];pr=min(1,u/1.45)
+        s_=SC[k%6]+(0.07*pr if k%2==0 else 0.07*(1-pr))
+        pu=max(0,1-u/0.25)**2
+        s_+=(0.28 if k==0 else 0.12)*pu
+        dx=PX[k%6]*(1-2*pr)*0.8+26*np.sin(60*t)*max(0,1-u/0.3)*(1 if k%3==0 else 0.4)
+        ang=(1.3 if k%2 else -1.3)*(0.35+pu)*(1-0.5*pr)
+        s_=max(s_,1.07)
+        Mx=cv2.getRotationMatrix2D((540,700),ang,s_);Mx[0,2]+=dx;Mx[1,2]+=7*np.sin(3.1*t)
+        f=cv2.warpAffine(A[n],Mx,(1080,1920),borderMode=cv2.BORDER_REPLICATE)
         if t<hend:
             f=blend(f,hk,sc=1-0.14*max(0,1-t/0.18))
         else:
@@ -102,11 +110,18 @@ def build(name,clip,segs,hook,hcols,subsA,mp3,subsB,shots,ctaT,track):
         else:
             for a,b,layer in shots:
                 if a<=t<b:
-                    u=t-a;dx_sc=1+0.22*max(0,1-u/0.22)**2+0.03*u
-                    f=blend(f,layer,sc=dx_sc);break
+                    u=t-a;i_=shots.index((a,b,layer));pu=max(0,1-u/0.25)**2
+                    sc=1-0.16*pu+0.035*min(1,u/(b-a))
+                    ang=(2.2 if i_%2==0 else -2.2)*pu+0.9*np.sin(2.4*u)
+                    Mx=cv2.getRotationMatrix2D((540,1000),ang,sc)
+                    Mx[0,2]+=(1 if i_%2==0 else -1)*260*pu+12*np.sin(1.9*u);Mx[1,2]+=9*np.sin(2.7*u)
+                    f=blend(f,Image.fromarray(cv2.warpAffine(np.asarray(layer),Mx,(1080,1920))));break
             for a,b,ws,i in cb:
                 if a<=t<b: f=blend(f,sl(ws,i));break
-        p.stdin.write(f.tobytes())
+        hit=max(0,1-abs(t-ctaT-0.12)/0.2)
+        z=1.0+0.02*min(1,t/(nB/FPS))+0.03*hit
+        Mx=cv2.getRotationMatrix2D((540,900),0,z);Mx[0,2]+=18*np.sin(70*t)*hit
+        p.stdin.write(cv2.warpAffine(f,Mx,(1080,1920),borderMode=cv2.BORDER_REPLICATE).tobytes())
     p.stdin.close();p.wait()
     fa=''.join(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS[s{i}];" for i,(a,b) in enumerate(segs))
     fa+=''.join(f'[s{i}]' for i in range(len(segs)))+f"concat=n={len(segs)}:v=0:a=1,loudnorm=I=-15:TP=-1.5,aresample=44100,aformat=channel_layouts=stereo,apad,atrim=0:{dA}[va];"
